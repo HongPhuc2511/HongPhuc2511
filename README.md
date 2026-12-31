@@ -27,13 +27,13 @@ Passionate about building scalable RESTful APIs, data-driven systems, and modern
 <div align="center">
 
 ### 📱 Frontend and Mobile
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,bootstrap" />
 
 ### ⚙️ Backend and Database
-<img src="https://skillicons.dev/icons?i=py,django,flask,mysql,postgres" />
+<img src="https://skillicons.dev/icons?i=py,django,flask,mysql,postgres,sqlite" />
 
 ### 🔧 Tools
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,selenium" />
 
 ### 🤖 AI
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
