@@ -36,8 +36,7 @@ Passionate about building scalable RESTful APIs, data-driven systems, and modern
 <img src="https://skillicons.dev/icons?i=git,github,docker,postman,selenium" />
 
 ### 🤖 AI
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://skillicons.dev/icons?i=sklearn" />
 
 </div>
 
