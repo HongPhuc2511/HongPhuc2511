@@ -35,9 +35,6 @@ Passionate about building scalable RESTful APIs, data-driven systems, and modern
 ### 🔧 Tools
 <img src="https://skillicons.dev/icons?i=git,github,docker,postman,selenium" />
 
-### 🤖 AI
-<img src="https://skillicons.dev/icons?i=sklearn" />
-
 </div>
 
 ---
