@@ -26,26 +26,18 @@ Passionate about building scalable RESTful APIs, data-driven systems, and modern
 
 <div align="center">
 
-### 📱 Mobile Development
-<img src="https://skillicons.dev/icons?i=react,ts,js" />
-
-### 🌐 Frontend and Web
-<img src="https://skillicons.dev/icons?i=react,nextjs,vite,ts,js,tailwind,bootstrap,html,css" />
+### 📱 Frontend and Mobile
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind" />
 
 ### ⚙️ Backend and Database
-<img src="https://skillicons.dev/icons?i=py,django,flask,prisma,mysql,postgres,sqlite" />
+<img src="https://skillicons.dev/icons?i=py,django,flask,mysql,postgres" />
 
-### 🔧 Tools and Testing
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,docker,vscode,postman,selenium" />
+### 🔧 Tools
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman" />
 
-### 🤖 AI and Integrations
+### 🤖 AI
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Weights_%26_Biases-FFBE00?style=for-the-badge&logo=weightsandbiases&logoColor=black" />
 <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
-<img src="https://img.shields.io/badge/OAuth2-3C3C3D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" />
-<img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" />
-<img src="https://img.shields.io/badge/VNPay-005BAA?style=for-the-badge" />
 
 </div>
 
